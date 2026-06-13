@@ -1,0 +1,125 @@
+
+/* Tablet */
+
+@media screen and (max-width: 900px) {
+
+    .quiz-card {
+        padding: 28px;
+    }
+
+    .intro-content h1 {
+        font-size: 3rem;
+    }
+
+    .intro-content p {
+        font-size: 1.1rem;
+    }
+
+}
+
+
+/* Mobil */
+
+@media screen and (max-width: 750px) {
+    .intro-section {
+        padding: 20px;
+    }
+
+    .intro-content {
+        width: 100%;
+    }
+
+    .intro-content h1 {
+        font-size: 2.2rem;
+        line-height: 1.2;
+    }
+
+    .intro-content p {
+        font-size: 1rem;
+        margin-bottom: 30px;
+    }
+
+    .quiz-card {
+        padding: 22px 18px;
+    }
+
+    .question-image {
+        max-width: 220px;
+    }
+
+    .result-image {
+        max-width: 220px;
+    }
+
+    .question-screen .button {
+        padding: 16px;
+        font-size: .95rem;
+    }
+
+    .intro-section .button {
+        width: 100%;
+        max-width: 150px;
+    }
+
+    .progress-info {
+        font-size: .95rem;
+    }
+
+    .feedback-window {
+       padding: 22px 18px;
+    }
+
+    .feedback-window img {
+        max-width: 180px;
+    }
+
+    .feedback-window p {
+        font-size: .95rem;
+    }
+
+}
+
+
+/* Små mobiler */
+
+@media screen and (max-width: 500px) {
+
+    .intro-content h1 {
+        font-size: 1.9rem;
+    }
+
+    .quiz-card {
+        padding: 18px 14px;
+    }
+
+    .quiz-card h2 {
+        font-size: 1.5rem;
+    }
+
+    .quiz-card p {
+        font-size: .95rem;
+    }
+
+    .question-screen .button {
+        font-size: .9rem;
+    }
+
+    
+}
+
+
+/* Lave skærme */
+
+@media screen and (max-height: 700px) {
+
+    .quiz-area {
+        padding: 20px 10px;
+    }
+
+    .quiz-card {
+        max-height: 95vh;
+        overflow: auto;
+    }
+
+}
+

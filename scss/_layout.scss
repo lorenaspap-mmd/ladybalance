@@ -1,0 +1,82 @@
+
+.intro-section {
+    width: 100%;
+    min-height: 100vh;
+    padding: 40px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.intro-content {
+    width: 100%;
+    max-width: 800px;
+    text-align: center;
+}
+
+
+.intro-content h1 {
+    color: $text-color;
+    font-size: clamp(2.5rem, 6vw, 4.5rem);
+    margin-bottom: $gap-medium;
+}
+
+
+.intro-content p {
+    max-width: 650px;
+    margin: 0 auto 40px;
+    font-size: 1.2rem;
+}
+
+
+
+
+.quiz-area {
+    min-height: 100vh;
+    padding: 30px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+
+.question-screen {
+    display: none;
+    width: 100%;
+}
+
+
+.question-screen.active {
+    display: flex;
+    justify-content: center;
+}
+
+
+.quiz-card {
+    width: 100%;
+    max-width: 850px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+    @include contentBox;
+
+}
+
+
+
+.question-image {
+    width: 100%;
+    max-width: 400px;
+    margin: 25px auto;
+}
+
+
+
+.result-image {
+    width: 100%;
+    max-width: 450px;
+    margin: 0 auto 25px;
+}
+

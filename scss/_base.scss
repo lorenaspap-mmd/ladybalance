@@ -1,0 +1,66 @@
+
+* {
+
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+
+
+body {
+
+    min-height: 100vh;
+    background: $main-color;
+    color: $text-color;
+    font-family: $body-font;
+
+}
+
+
+
+main {
+
+    width: 100%;
+    min-height: 100vh;
+
+}
+
+
+
+h1, h2, h3 {
+
+    font-family: $title-font;
+    font-weight: 600;
+
+}
+
+
+
+p {
+
+    line-height: 1.7;
+    font-weight: 500;
+
+}
+
+
+
+a {
+
+    text-decoration: none;
+
+    cursor: pointer;
+
+}
+
+
+img {
+
+    display: block;
+
+    max-width: 100%;
+
+}
+
